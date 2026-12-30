@@ -1,14 +1,10 @@
-# 👥 HR Workforce Attrition Analytics Dashboard
+# HR Workforce Attrition Analytics Dashboard
 
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![HR Analytics](https://img.shields.io/badge/HR_Analytics-Workforce_Planning-blue?style=for-the-badge)
-![Data Storytelling](https://img.shields.io/badge/Data_Storytelling-Executive_Reporting-green?style=for-the-badge)
-![Author](https://img.shields.io/badge/Author-Ahmed_Mohamed-cyan?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
+**Tools:** Tableau, HR Analytics, Data Storytelling
 
 ---
 
-## 📌 Executive Summary
+## Executive Summary
 
 The **HR Workforce Attrition Analytics Dashboard** is an executive-level workforce intelligence tool created in **Tableau**. Built to empower Human Resources directors and talent management executives, this dashboard analyzes employee attrition patterns across organizational roles, age demographics, tenure, job satisfaction levels, and salary tiers.
 
@@ -16,14 +12,14 @@ Studying an enterprise dataset of **1,480 total employees** and **238 total depa
 
 ---
 
-## 🖼️ Visual Preview & Media Assets
+## Visual Preview & Media Assets
 
-### 📊 Interactive Tableau Dashboard Snapshot
+### Interactive Tableau Dashboard Snapshot
 ![HR Attrition Dashboard](dashboard.png)
 
 ---
 
-## 🎯 Business Problem & Key HR Questions
+## Business Problem & Key HR Questions
 
 High turnover leads to substantial recruitment costs, lost institutional knowledge, and decreased team productivity. Key questions addressed by this analysis include:
 1. **High-Risk Demographics**: Which age brackets and tenure groups display the highest churn rates?
@@ -32,7 +28,7 @@ High turnover leads to substantial recruitment costs, lost institutional knowled
 
 ---
 
-## 🏗️ Data Structure & Calculated Fields
+## Data Structure & Calculated Fields
 
 The dataset comprises detailed workforce demographic records processed and transformed in Tableau:
 
@@ -45,7 +41,7 @@ The dataset comprises detailed workforce demographic records processed and trans
 
 ---
 
-## 📈 Dashboard Layout & Key Findings
+## Dashboard Layout & Key Findings
 
 1. **Executive Summary Header**:
    - Headline Metrics: 1,480 Total Employees | 238 Attrition Count | 16.08% Attrition Rate | 1,242 Active Staff.
@@ -60,7 +56,7 @@ The dataset comprises detailed workforce demographic records processed and trans
 
 ---
 
-## 💡 HR Strategic Recommendations
+## HR Strategic Recommendations
 
 - **Early Career Retention Program**: Redesign onboarding and career progression pathways for employees aged 18-25 to curb the 35.77% attrition rate.
 - **Overtime & Burnout Audit**: Review overtime workloads in Sales and R&D departments to prevent employee exhaustion.
@@ -68,21 +64,21 @@ The dataset comprises detailed workforce demographic records processed and trans
 
 ---
 
-## 🛠️ How to Open & Explore
+## How to Open & Explore
 
 1. Clone this repository:
-   ```bash
-   git clone https://github.com/albashmohandisahmed/hr-attrition-dashboard.git
-   ```
+```bash
+git clone https://github.com/albashmohandisahmed/hr-attrition-dashboard.git
+```
 2. Open `dashboard.png` to inspect the visual snapshot of the Tableau workbook layout.
 
 ---
 
-## 👨‍💻 Author & Contact
+## Author & Contact
 
 **Ahmed Mohamed Abd El Hamid**  
 *Data Analyst | Business Intelligence Analyst*  
-📍 Cairo, Egypt  
-📧 **Email**: [albashmohandisahmed@gmail.com](mailto:albashmohandisahmed@gmail.com)  
-🔗 **LinkedIn**: [linkedin.com/in/ahmed-mohamed-abd-el-hamid-ali](https://linkedin.com/in/ahmed-mohamed-abd-el-hamid-ali)  
-🐙 **GitHub**: [github.com/albashmohandisahmed](https://github.com/albashmohandisahmed)
+Cairo, Egypt  
+- **Email**: [albashmohandisahmed@gmail.com](mailto:albashmohandisahmed@gmail.com)
+- **LinkedIn**: [linkedin.com/in/ahmed-mohamed-abd-el-hamid-ali](https://linkedin.com/in/ahmed-mohamed-abd-el-hamid-ali)
+- **GitHub**: [github.com/albashmohandisahmed](https://github.com/albashmohandisahmed)
